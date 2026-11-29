@@ -5,6 +5,7 @@ Mathematical models written in Python by Isabella Borjas.
 ## Student Loan Repayment (`Student_Loan.ipynb`)
 
 **Type:** Two-variable model
+
 **Question:** How long would it take a borrower to pay off federal student loans under an income-based repayment (IBR) plan?
 
 - **State:** Remaining student loan balance
@@ -16,6 +17,7 @@ Mathematical models written in Python by Isabella Borjas.
 ## Tennis Set Simulation (`Tennis.ipynb`)
 
 **Type:** Monte Carlo simulation
+
 **Question:** How do two tennis players' service-point winning probabilities (SPW) affect their chances of winning a set?
 
 - Simulates full sets point by point using standard game, deuce, set, and tiebreak rules (based on the USTA "Friend at Court" handbook)
